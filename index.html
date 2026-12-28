@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0F172A"><title>KivuShield Audit</title><link rel="manifest" href="/manifest.webmanifest"><link rel="stylesheet" href="/style.css"></head>
+<body><header><div class="brand" id="brand"><div class="shield">◇</div><div><b>KivuShield Audit</b><small>DEFENSIVE SECURITY AUDIT</small></div></div><span id="status">Déconnecté</span></header>
+<main><section class="hero"><h1>Console d’audit défensif</h1><p>Chaque vérification exige une autorisation documentée et un périmètre valide.</p></section>
+<section id="login" class="panel"><h2>Connexion administrateur</h2><form id="loginForm"><label>Mot de passe administrateur<input id="password" type="password" required autocomplete="current-password"></label><button>Se connecter</button></form><p class="hint">Accès discret : cliquez cinq fois sur le logo pour afficher cette zone si elle est masquée.</p></section>
+<section id="app" hidden><div class="panel"><h2>Créer une mission autorisée</h2><form id="missionForm" class="grid">
+<label>Client<input name="client" required></label><label>URL cible exacte<input name="target" type="url" placeholder="https://exemple.com" required></label>
+<label>Périmètre exact (domaines séparés par virgule)<input name="scope" placeholder="exemple.com" required></label><label>Expiration de l'autorisation<input name="expiresAt" type="datetime-local" required></label>
+<label class="wide">Référence de preuve d'accord (e-mail/document/signature)<input name="proofReference" required></label><button class="wide">Enregistrer l'autorisation</button></form></div>
+<div class="panel"><h2>Missions enregistrées</h2><div id="missions">Aucune mission.</div></div>
+<div class="panel"><h2>Résultats / activité</h2><div id="results">Aucun audit lancé.</div><button id="stop" class="danger">Kill Switch / arrêt d’urgence</button></div>
+<div class="panel"><h2>Configuration IA</h2><p>La clé Gemini ne se saisit jamais ici. Ajoutez-la dans le fichier serveur <code>.env</code>, variable <code>GEMINI_API_KEY</code>.</p></div>
+</section></main><footer>KivuShield Audit · MVP 1.0 · Usage autorisé uniquement</footer><script src="/app.js"></script></body></html>

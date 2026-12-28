@@ -1,0 +1,19 @@
+MODÈLE D'AUTORISATION ÉCRITE — KIVUSHIELD AUDIT
+
+Client / organisation :
+Représentant autorisé :
+Auditeur / prestataire :
+Cible(s) exacte(s) :
+Périmètre inclus (domaines/URLs) :
+Périmètre exclu :
+Type de vérifications autorisées : contrôles HTTP/TLS non destructifs.
+Date et heure de début (fuseau) :
+Date et heure d'expiration (fuseau) :
+Limite de fréquence / fenêtre d'intervention :
+Contact d'urgence / arrêt :
+Traitement, conservation et suppression des résultats :
+Référence du contrat / e-mail :
+Nom, fonction et signature du représentant :
+Date de signature :
+
+Aucun audit ne doit commencer avant validation de cette autorisation et vérification du périmètre.

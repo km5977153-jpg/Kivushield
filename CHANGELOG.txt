@@ -1,0 +1,1 @@
+1.0.0 — MVP initial : gestion de missions autorisées, authentification admin, contrôle HTTP/TLS limité, résumé Gemini côté serveur, journal JSON et export JSON.
